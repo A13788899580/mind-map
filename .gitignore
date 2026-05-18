@@ -4,3 +4,10 @@ dist_electron
 simple-mind-map/dist
 simple-mind-map/types
 utools/dist
+
+# wrangler files
+.wrangler
+.dev.vars*
+!.dev.vars.example
+.env*
+!.env.example
